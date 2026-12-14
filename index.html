@@ -1,0 +1,682 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Poovesh J — B.Com (CA) graduate, Python programmer, and web developer building business, banking, healthcare, and modern web applications."
+    />
+    <title>Poovesh J | Software &amp; Web Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+    <div class="ambient-bg" aria-hidden="true">
+      <div class="ambient-orb orb-1"></div>
+      <div class="ambient-orb orb-2"></div>
+      <div class="ambient-orb orb-3"></div>
+      <div class="ambient-grid"></div>
+    </div>
+
+    <header class="site-header" id="siteHeader">
+      <div class="container nav-wrap">
+        <a href="#home" class="brand" aria-label="Poovesh J home">
+          <span class="brand-mark">&lt;</span>Poovesh<span class="brand-mark">/&gt;</span>
+        </a>
+
+        <button class="menu-toggle" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="main-nav" id="navMenu" aria-label="Main navigation">
+          <a href="#home" class="nav-link active">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#contact" class="nav-link nav-cta">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="status-pill reveal-hero">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>Open to IT &amp; Software Developer Roles</span>
+            </div>
+
+            <p class="eyebrow reveal-hero">Hello, I’m Poovesh J</p>
+            <h1 class="reveal-hero">
+              Building reliable <span class="gradient-text">web &amp; Python</span> applications with clean architecture.
+            </h1>
+
+            <p class="typing-line reveal-hero" aria-live="polite">
+              <span class="typing-prefix">Role Focus:</span>
+              <span class="typing-text" id="typingText">Python &amp; Web Developer</span>
+              <span class="typing-cursor" aria-hidden="true">|</span>
+            </p>
+
+            <p class="lead reveal-hero">
+              I am a <strong>B.Com (CA)</strong> graduate with hands-on experience in
+              <strong>IT operations, document management, publishing workflows, and web development</strong>.
+              With my <strong>Python programming language training completed</strong> and active
+              <strong>MySQL database learning</strong>, I build practical business, healthcare, banking, and marketing applications.
+            </p>
+
+            <div class="hero-meta reveal-hero" aria-label="Professional specialties">
+              <span>Python Completed</span>
+              <span>Web Developer</span>
+              <span>MySQL Learning</span>
+              <span>Business Apps</span>
+            </div>
+
+            <div class="cta-row reveal-hero">
+              <a class="btn btn-primary magnetic" href="#projects">
+                <span>Explore 4 Projects</span>
+                <span class="btn-arrow" aria-hidden="true">→</span>
+              </a>
+              <a class="btn btn-secondary magnetic" href="#contact">Hire Me</a>
+              <button class="btn btn-ghost" type="button" id="copyEmailHero" data-email="poovesh890@gmail.com">
+                Copy Email
+              </button>
+            </div>
+
+            <div class="social-row reveal-hero">
+              <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://www.linkedin.com/in/poovesh-j-025940286" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a href="mailto:poovesh890@gmail.com">poovesh890@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal-hero">
+            <div class="profile-card" id="profileCard">
+              <div class="profile-glow" aria-hidden="true"></div>
+              <div class="profile-top-bar">
+                <span class="profile-badge">Available Now</span>
+                <span class="profile-loc">Dindigul, India</span>
+              </div>
+              <div class="profile-image-wrap">
+                <div class="avatar-ring" aria-hidden="true"></div>
+                <img
+                  src="poovesh.jpg"
+                  alt="Poovesh J"
+                  class="profile-avatar"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+                />
+                <div class="profile-fallback" aria-label="Poovesh J initials">PJ</div>
+              </div>
+              <p class="role">Software &amp; Web Developer</p>
+              <p class="role-sub">B.Com (CA) • Python &amp; Web Solutions</p>
+              <ul class="stack-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Python ✓</li>
+                <li>MySQL</li>
+                <li>React.js</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-band">
+        <div class="container stats-grid">
+          <div class="stat-box reveal" style="--delay: 0ms">
+            <div class="stat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+            </div>
+            <strong class="counter" data-target="1" data-suffix="+">1+</strong>
+            <span>Year IT Experience</span>
+          </div>
+
+          <div class="stat-box reveal" style="--delay: 90ms">
+            <div class="stat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" />
+              </svg>
+            </div>
+            <strong class="counter" data-target="10" data-suffix="+">10+</strong>
+            <span>Core Technical Skills</span>
+          </div>
+
+          <div class="stat-box reveal" style="--delay: 180ms">
+            <div class="stat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="14" rx="2" />
+                <path d="M8 21h8M12 18v3" />
+              </svg>
+            </div>
+            <strong class="counter" data-target="4" data-suffix="">4</strong>
+            <span>Featured Projects</span>
+          </div>
+
+          <div class="stat-box reveal" style="--delay: 270ms">
+            <div class="stat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+              </svg>
+            </div>
+            <strong class="counter" data-target="100" data-suffix="%">100%</strong>
+            <span>Growth Mindset</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p>Get to know me</p>
+            <h2>About <span>Me</span></h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-copy reveal" style="--delay: 60ms">
+              <h3>Focused on building practical solutions in the IT and software development field.</h3>
+              <p>
+                I am a B.Com (CA) graduate with over one year of professional experience at DCI Technology Pvt. Ltd.,
+                where I worked in document management, publishing operations, quality assurance, and digital workflow
+                support. This background strengthened my attention to detail, structured problem-solving, and reliability
+                in deadline-driven IT teams.
+              </p>
+              <p>
+                Having <strong>completed Python programming</strong> and currently expanding my backend expertise in
+                <strong>MySQL</strong> alongside <strong>HTML, CSS, JavaScript, React.js, Git, and GitHub</strong>, I build
+                end-to-end applications—including a complete <strong>Employee Management System</strong> for business operations,
+                healthcare, banking utilities, and marketing web pages.
+              </p>
+            </div>
+
+            <div class="about-panel">
+              <div class="mini-card reveal" style="--delay: 100ms">
+                <span class="card-label">Primary Track</span>
+                <h4>Full Stack Web &amp; Python Development</h4>
+              </div>
+              <div class="mini-card accent reveal" style="--delay: 180ms">
+                <span class="card-label">Key Milestone</span>
+                <h4>Python Completed • Learning MySQL</h4>
+              </div>
+              <div class="mini-card reveal" style="--delay: 260ms">
+                <span class="card-label">Location</span>
+                <h4>Dindigul, Tamil Nadu, India</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt-bg" id="skills">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p>Core strengths &amp; stack</p>
+            <h2>Skills &amp; <span>Certifications</span></h2>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card reveal" style="--delay: 0ms">
+              <div class="skill-top">
+                <div class="skill-icon">PY</div>
+                <span class="skill-status status-done">Completed</span>
+              </div>
+              <h3>Python Programming</h3>
+              <p>Completed core &amp; intermediate Python: OOP, functions, file handling, data structures, and backend logic.</p>
+              <div class="skill-meter" aria-label="Python proficiency 100 percent">
+                <div class="meter-head">
+                  <span>Progress</span>
+                  <span>100%</span>
+                </div>
+                <div class="meter-track"><span class="meter-fill" data-width="100%"></span></div>
+              </div>
+            </article>
+
+            <article class="skill-card reveal" style="--delay: 70ms">
+              <div class="skill-top">
+                <div class="skill-icon">SQL</div>
+                <span class="skill-status status-learning">Learning</span>
+              </div>
+              <h3>MySQL Database</h3>
+              <p>Learning relational database design, SQL queries, CRUD operations, keys, and table joins for apps.</p>
+              <div class="skill-meter" aria-label="MySQL learning progress 70 percent">
+                <div class="meter-head">
+                  <span>Progress</span>
+                  <span>70%</span>
+                </div>
+                <div class="meter-track"><span class="meter-fill meter-amber" data-width="70%"></span></div>
+              </div>
+            </article>
+
+            <article class="skill-card reveal" style="--delay: 140ms">
+              <div class="skill-top">
+                <div class="skill-icon">WEB</div>
+                <span class="skill-status status-proficient">Proficient</span>
+              </div>
+              <h3>Web Development</h3>
+              <p>HTML5, CSS3, JavaScript, responsive layouts, and interactive user interfaces for modern browsers.</p>
+              <div class="skill-meter" aria-label="Web development proficiency 92 percent">
+                <div class="meter-head">
+                  <span>Progress</span>
+                  <span>92%</span>
+                </div>
+                <div class="meter-track"><span class="meter-fill" data-width="92%"></span></div>
+              </div>
+            </article>
+
+            <article class="skill-card reveal" style="--delay: 210ms">
+              <div class="skill-top">
+                <div class="skill-icon">RE</div>
+                <span class="skill-status status-learning">Learning</span>
+              </div>
+              <h3>Frontend &amp; React.js</h3>
+              <p>Component-based UI architecture, state management fundamentals, and clean frontend engineering.</p>
+              <div class="skill-meter" aria-label="React learning progress 65 percent">
+                <div class="meter-head">
+                  <span>Progress</span>
+                  <span>65%</span>
+                </div>
+                <div class="meter-track"><span class="meter-fill meter-amber" data-width="65%"></span></div>
+              </div>
+            </article>
+
+            <article class="skill-card reveal" style="--delay: 280ms">
+              <div class="skill-top">
+                <div class="skill-icon">GIT</div>
+                <span class="skill-status status-proficient">Proficient</span>
+              </div>
+              <h3>Git &amp; GitHub</h3>
+              <p>Version control, branching workflows, repository management, and collaborative code tracking.</p>
+              <div class="skill-meter" aria-label="Git and GitHub proficiency 85 percent">
+                <div class="meter-head">
+                  <span>Progress</span>
+                  <span>85%</span>
+                </div>
+                <div class="meter-track"><span class="meter-fill" data-width="85%"></span></div>
+              </div>
+            </article>
+
+            <article class="skill-card reveal" style="--delay: 350ms">
+              <div class="skill-top">
+                <div class="skill-icon">XML</div>
+                <span class="skill-status status-proficient">Proficient</span>
+              </div>
+              <h3>XML &amp; QA Support</h3>
+              <p>Structured document processing, formatting accuracy, publishing workflows, and quality verification.</p>
+              <div class="skill-meter" aria-label="XML and QA proficiency 90 percent">
+                <div class="meter-head">
+                  <span>Progress</span>
+                  <span>90%</span>
+                </div>
+                <div class="meter-track"><span class="meter-fill" data-width="90%"></span></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="learning-grid">
+            <article class="learning-card reveal" style="--delay: 60ms">
+              <span class="learning-tag tag-done">Completed • Python</span>
+              <h3>Python Programming Language</h3>
+              <ul class="mini-list">
+                <li>Syntax, control flow, functions &amp; modules</li>
+                <li>Object-oriented programming &amp; file I/O</li>
+                <li>Applied in Employee, Bank &amp; Blood Bank apps</li>
+              </ul>
+            </article>
+
+            <article class="learning-card reveal" style="--delay: 140ms">
+              <span class="learning-tag tag-learning">Currently Learning • Database</span>
+              <h3>MySQL &amp; Data Modeling</h3>
+              <ul class="mini-list">
+                <li>Database schemas, primary &amp; foreign keys</li>
+                <li>SELECT, INSERT, UPDATE, DELETE &amp; JOINs</li>
+                <li>Connecting Python logic with structured tables</li>
+              </ul>
+            </article>
+
+            <article class="learning-card reveal" style="--delay: 220ms">
+              <span class="learning-tag">Certificate • Productivity</span>
+              <h3>Digital Productivity &amp; XML</h3>
+              <ul class="mini-list">
+                <li>Cyber Security and Data Privacy fundamentals</li>
+                <li>XML tags, attributes &amp; publishing pipelines</li>
+                <li>Continuous upskilling in modern web stacks</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p>Selected work</p>
+            <h2>Featured <span>Projects</span></h2>
+          </div>
+
+          <div class="project-filters reveal" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">
+              All Projects (4)
+            </button>
+            <button class="filter-btn" type="button" data-filter="python" role="tab" aria-selected="false">
+              Python &amp; MySQL Apps (3)
+            </button>
+            <button class="filter-btn" type="button" data-filter="web" role="tab" aria-selected="false">
+              Marketing Web Page (1)
+            </button>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card reveal" style="--delay: 0ms" data-project="employee" data-category="python">
+              <div class="project-preview preview-employee" aria-hidden="true">
+                <div class="preview-dots"><span></span><span></span><span></span></div>
+                <div class="preview-visual">
+                  <svg viewBox="0 0 64 64" fill="none">
+                    <circle cx="24" cy="24" r="7" fill="rgba(167,139,250,0.22)" stroke="#c4b5fd" stroke-width="2.4"/>
+                    <circle cx="42" cy="26" r="5.5" fill="rgba(94,234,212,0.18)" stroke="#5eead4" stroke-width="2.2"/>
+                    <path d="M12 46C12 39.4 17.4 34 24 34C30.6 34 36 39.4 36 46" stroke="#c4b5fd" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M35 46C35.8 40.8 39.6 37 44.5 37C48.8 37 52 40.5 52 46" stroke="#5eead4" stroke-width="2.4" stroke-linecap="round"/>
+                  </svg>
+                  <div class="preview-pills">
+                    <span class="pill-highlight">Completed ✓</span>
+                    <span>Staff &amp; Payroll</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-header">
+                <div class="project-badge">01</div>
+                <span class="project-type type-business">Business App • Completed</span>
+              </div>
+              <h3>Employee Management System</h3>
+              <p>
+                A complete business development application built to manage staff profiles, department roles, attendance
+                records, task assignments, and payroll tracking from a centralized workflow.
+              </p>
+              <ul class="project-highlights">
+                <li>Employee onboarding, department &amp; role directory</li>
+                <li>Attendance logging, shift tracking &amp; leave status</li>
+                <li>Salary/payroll records &amp; business task reporting</li>
+              </ul>
+              <div class="tag-row">
+                <span>Python</span>
+                <span>MySQL</span>
+                <span>CRUD Ops</span>
+                <span>Business UI</span>
+              </div>
+              <button class="project-btn" type="button" data-open-modal="employee">
+                View Project Details <span aria-hidden="true">→</span>
+              </button>
+            </article>
+
+            <article class="project-card reveal" style="--delay: 90ms" data-project="blood" data-category="python">
+              <div class="project-preview preview-blood" aria-hidden="true">
+                <div class="preview-dots"><span></span><span></span><span></span></div>
+                <div class="preview-visual">
+                  <svg viewBox="0 0 64 64" fill="none">
+                    <path d="M32 10C32 10 16 28 16 40C16 48.8 23.2 56 32 56C40.8 56 48 48.8 48 40C48 28 32 10 32 10Z" fill="rgba(244,63,94,0.22)" stroke="#fb7185" stroke-width="2.5"/>
+                    <path d="M32 31V45M25 38H39" stroke="#fda4af" stroke-width="3" stroke-linecap="round"/>
+                  </svg>
+                  <div class="preview-pills">
+                    <span>O+ Ready</span>
+                    <span>A+ • 12 Units</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-header">
+                <div class="project-badge">02</div>
+                <span class="project-type">Healthcare App</span>
+              </div>
+              <h3>Blood Donor &amp; Bank App</h3>
+              <p>
+                A blood bank and donor coordination application designed to register donors, filter availability by
+                blood group, manage stock units, and streamline urgent blood requests.
+              </p>
+              <ul class="project-highlights">
+                <li>Donor registration &amp; blood group search</li>
+                <li>Real-time blood unit inventory tracking</li>
+                <li>Emergency request &amp; contact workflow</li>
+              </ul>
+              <div class="tag-row">
+                <span>Python</span>
+                <span>MySQL</span>
+                <span>HTML/CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <button class="project-btn" type="button" data-open-modal="blood">
+                View Project Details <span aria-hidden="true">→</span>
+              </button>
+            </article>
+
+            <article class="project-card reveal" style="--delay: 180ms" data-project="bank" data-category="python">
+              <div class="project-preview preview-bank" aria-hidden="true">
+                <div class="preview-dots"><span></span><span></span><span></span></div>
+                <div class="preview-visual">
+                  <svg viewBox="0 0 64 64" fill="none">
+                    <path d="M12 24L32 12L52 24H12Z" fill="rgba(94,234,212,0.2)" stroke="#5eead4" stroke-width="2.5" stroke-linejoin="round"/>
+                    <path d="M18 28V44M27 28V44M37 28V44M46 28V44M12 48H52" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round"/>
+                  </svg>
+                  <div class="preview-pills">
+                    <span>Secure Ledger</span>
+                    <span>Instant Transfer</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-header">
+                <div class="project-badge">03</div>
+                <span class="project-type">FinTech App</span>
+              </div>
+              <h3>Digital Bank Management App</h3>
+              <p>
+                A structured banking application built to handle account creation, secure balance inquiries, deposits,
+                withdrawals, fund transfers, and transaction history logging.
+              </p>
+              <ul class="project-highlights">
+                <li>Account creation &amp; PIN/input validation</li>
+                <li>Deposit, withdrawal &amp; transfer operations</li>
+                <li>Structured ledger &amp; transaction records</li>
+              </ul>
+              <div class="tag-row">
+                <span>Python</span>
+                <span>MySQL</span>
+                <span>OOP Logic</span>
+                <span>UI Design</span>
+              </div>
+              <button class="project-btn" type="button" data-open-modal="bank">
+                View Project Details <span aria-hidden="true">→</span>
+              </button>
+            </article>
+
+            <article class="project-card reveal" style="--delay: 270ms" data-project="marketing" data-category="web">
+              <div class="project-preview preview-marketing" aria-hidden="true">
+                <div class="preview-dots"><span></span><span></span><span></span></div>
+                <div class="preview-visual">
+                  <svg viewBox="0 0 64 64" fill="none">
+                    <path d="M14 46L26 34L35 41L50 22" stroke="#34d399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M40 22H50V32" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <rect x="12" y="14" width="40" height="36" rx="6" stroke="rgba(125,211,252,0.45)" stroke-width="2"/>
+                  </svg>
+                  <div class="preview-pills">
+                    <span>+145% Growth</span>
+                    <span>Lead Funnel</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-header">
+                <div class="project-badge">04</div>
+                <span class="project-type">Web Page</span>
+              </div>
+              <h3>Marketing Development Web Page</h3>
+              <p>
+                A modern, conversion-focused digital marketing web page featuring responsive campaign sections, service
+                cards, client trust metrics, and interactive lead capture forms.
+              </p>
+              <ul class="project-highlights">
+                <li>Responsive hero &amp; campaign showcase</li>
+                <li>Service tiers &amp; growth analytics layout</li>
+                <li>Interactive CTA &amp; lead-generation form</li>
+              </ul>
+              <div class="tag-row">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Responsive</span>
+              </div>
+              <button class="project-btn" type="button" data-open-modal="marketing">
+                View Project Details <span aria-hidden="true">→</span>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt-bg" id="experience">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p>Professional journey</p>
+            <h2>Experience &amp; <span>Education</span></h2>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-item reveal">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2024 – Present</span>
+                <h3>DCI Technology Pvt. Ltd.</h3>
+                <h4>Document Management &amp; Publishing Support</h4>
+                <ul>
+                  <li>Managed client document workflows and structured publishing tasks in a professional IT-driven environment.</li>
+                  <li>Performed document formatting, XML structuring, quality review, and accuracy checks for consistent output.</li>
+                  <li>Utilized HTML, CSS, Visual Studio Code, and digital workflow tools to support technical publishing operations.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal" style="--delay: 120ms">
+              <div class="timeline-dot dot-secondary"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">Undergraduate Degree</span>
+                <h3>B.Com (Computer Applications)</h3>
+                <h4>Commerce &amp; Computing Foundation</h4>
+                <ul>
+                  <li>Built strong analytical, accounting, and computer application fundamentals supporting business &amp; FinTech software logic.</li>
+                  <li>Completed Python programming training and built practical applications including an Employee Management System while advancing in MySQL and React.js.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container contact-wrap">
+          <div class="section-heading left-align reveal">
+            <p>Let’s connect</p>
+            <h2>Contact <span>Me</span></h2>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-card reveal" style="--delay: 40ms">
+              <h3>Open to new opportunities</h3>
+              <p>
+                I am seeking an opportunity in an IT company where I can contribute my Python programming skills,
+                web development experience, MySQL learning, and strong work ethic while continuing to grow in a
+                collaborative engineering team.
+              </p>
+
+              <div class="contact-list">
+                <div>
+                  <span>Email</span>
+                  <div class="email-copy-row">
+                    <a href="mailto:poovesh890@gmail.com">poovesh890@gmail.com</a>
+                    <button type="button" class="copy-mini-btn" id="copyEmailCard" data-email="poovesh890@gmail.com">
+                      Copy
+                    </button>
+                  </div>
+                </div>
+                <div>
+                  <span>Location</span>
+                  <p>Dindigul, Tamil Nadu, India</p>
+                </div>
+                <div>
+                  <span>Target Role</span>
+                  <p>Software / Full Stack Web Developer</p>
+                </div>
+              </div>
+            </div>
+
+            <form class="contact-form reveal" id="contactForm" style="--delay: 120ms">
+              <div class="form-row">
+                <input type="text" name="name" placeholder="Your Name" required />
+                <input type="email" name="email" placeholder="Your Email" required />
+              </div>
+              <input type="text" name="subject" id="contactSubject" placeholder="Subject" required />
+              <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+              <button type="submit" class="btn btn-primary magnetic">Send Message</button>
+              <p class="form-status" id="formStatus" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <a href="#home" class="brand">
+          <span class="brand-mark">&lt;</span>Poovesh<span class="brand-mark">/&gt;</span>
+        </a>
+        <p>© <span id="year">2026</span> Poovesh J. Built with precision &amp; passion.</p>
+      </div>
+    </footer>
+
+    <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+      <div class="modal-backdrop" id="modalBackdrop"></div>
+      <div class="modal-dialog">
+        <button class="modal-close" id="modalClose" type="button" aria-label="Close project details">×</button>
+        <span class="modal-type" id="modalType"></span>
+        <h3 id="modalTitle"></h3>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-block">
+          <h4>Key Features &amp; Architecture</h4>
+          <ul id="modalFeatures"></ul>
+        </div>
+        <div class="modal-block">
+          <h4>Tech Stack</h4>
+          <div class="tag-row" id="modalTags"></div>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary" id="modalDiscussBtn">Discuss This Project →</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+      <svg class="scroll-ring" viewBox="0 0 48 48" aria-hidden="true">
+        <circle class="scroll-ring-track" cx="24" cy="24" r="21" />
+        <circle class="scroll-ring-fill" id="scrollRingFill" cx="24" cy="24" r="21" />
+      </svg>
+      <span class="scroll-top-arrow">↑</span>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
